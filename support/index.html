@@ -11,7 +11,7 @@
 <body>
   <main>
     <h1>Aurora Vitals Support</h1>
-    <p class="meta">Last updated: July 23, 2026</p>
+    <p class="meta">Last updated: July 30, 2026</p>
 
     <p>For support, email <a href="mailto:warezhao@gmail.com">warezhao@gmail.com</a>.</p>
     <p>Please include:</p>
@@ -32,7 +32,10 @@
     <p>Aurora Vitals Pro is a one-time lifetime unlock processed by the App Store. If Pro content stays locked after purchase, open any locked card to reach the upgrade screen and tap "Restore Purchases" while signed in with the same Apple Account. Purchase problems such as billing or refunds are handled by Apple through Report a Problem.</p>
 
     <h2>Local Cache Reset</h2>
-    <p>Data Management in Aurora Vitals clears local summaries, habit logs, recovery actions, and sync state stored by Aurora Vitals. It does not delete raw Apple Health samples.</p>
+    <p>Data Management in Aurora Vitals clears local summaries, habit logs, recovery actions, completed-workout summaries, query checkpoints, and sync state stored by Aurora Vitals. The next refresh can rebuild HealthKit-derived summaries. Reset does not delete workouts, heart rate, energy, routes, or other raw Apple Health samples.</p>
+
+    <h2>Data Export</h2>
+    <p>Data Management exports deterministic CSV and JSON schema version 2 files through the system share sheet. Completed-workout rows contain only compact workout, heart-rate coverage/zone and energy summaries; daily energy rows contain active, resting, total and workout-contribution summaries. Raw heart-rate samples, HealthKit anchors, internal backups and workout routes are never included.</p>
 
     <nav aria-label="Footer">
       <a href="../">Home</a>

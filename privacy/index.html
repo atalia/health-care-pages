@@ -11,7 +11,7 @@
 <body>
   <main>
     <h1>Aurora Vitals Privacy Policy</h1>
-    <p class="meta">Last updated: July 22, 2026</p>
+    <p class="meta">Last updated: July 29, 2026</p>
 
     <p>Aurora Vitals is a personal health and fitness trend app for iPhone and Apple Watch. It keeps health summaries, habit logs, recovery actions, and Watch sync state on the user's device and in the local App Group cache.</p>
 
@@ -21,7 +21,7 @@
       <li>Steps</li>
       <li>Workouts</li>
       <li>Heart rate variability (SDNN)</li>
-      <li>Heart rate samples within sleep windows</li>
+      <li>Heart rate samples within sleep windows and associated with completed workouts</li>
       <li>Resting heart rate</li>
       <li>Sleep</li>
       <li>Respiratory rate</li>
@@ -37,15 +37,15 @@
       <li>Walking steadiness</li>
       <li>Mindful sessions</li>
     </ul>
-    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data.</p>
+    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, completed-workout intensity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data. Completed-workout heart rate is processed on device and summarized as average, maximum, coverage, and zone durations for personal trend reference, not for medical diagnosis; raw heart-rate samples and workout routes are not retained or exported.</p>
 
     <h2>Local Processing</h2>
     <p>Aurora Vitals does not upload HealthKit data, habit logs, recovery actions, or generated summaries to cloud services. The app does not use advertising, analytics SDKs, third-party tracking, or remote AI processing.</p>
     <p>On supported devices, Local Coach can use Apple's on-device system language model to select and order up to three existing semantic trend observations. Displayed text still comes from Aurora Vitals' localized, rule-produced summaries. This runs only when the Local Coach detail is opened. Raw HealthKit samples are not placed in the prompt, and the model selection is not saved, logged, exported, or synced to Apple Watch or widgets. If the system model is unavailable or its selection does not pass the app's safety checks, Aurora Vitals keeps the deterministic local summary instead.</p>
-    <p>When a user chooses to export their data from Data Management, Aurora Vitals creates CSV and JSON files in temporary on-device storage and hands them to the system share sheet. The app does not upload or otherwise transmit those export files.</p>
+    <p>When a user chooses to export their data from Data Management, Aurora Vitals creates CSV and JSON files in temporary on-device storage and hands them to the system share sheet. Schema version 2 includes completed-workout summaries and daily energy summaries, but excludes raw heart-rate samples, HealthKit anchors, internal backups and workout routes. The app does not upload or otherwise transmit those export files.</p>
 
     <h2>Storage And Deletion</h2>
-    <p>Aurora Vitals stores generated summaries, preferences, habit logs, recovery actions, and Watch/widget sync state in local device storage and the App Group container. Users can clear Aurora Vitals' local cache from Data Management in the app. Clearing the local cache does not delete raw samples from the Apple Health app.</p>
+    <p>Aurora Vitals stores generated summaries, preferences, habit logs, recovery actions, completed-workout summaries, query checkpoints, and Watch/widget sync state in local device storage and the App Group container. Users can clear Aurora Vitals' local cache from Data Management in the app. The reset removes those local artifacts so the next refresh can rebuild them from read-only HealthKit access; it does not delete workouts, heart rate, energy, routes, or other raw samples from the Apple Health app.</p>
     <p>Users can revoke HealthKit permissions at any time in the Health app or iOS Settings. After permission is revoked, Aurora Vitals stops reading HealthKit data and missing metrics appear as collecting or unavailable.</p>
 
     <h2>Notifications</h2>
