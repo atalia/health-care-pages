@@ -11,9 +11,9 @@
 <body>
   <main>
     <h1>Aurora Vitals Privacy Policy</h1>
-    <p class="meta">Last updated: July 29, 2026</p>
+    <p class="meta">Last updated: September 30, 2026</p>
 
-    <p>Aurora Vitals is a personal health and fitness trend app for iPhone and Apple Watch. It keeps health summaries, habit logs, recovery actions, and Watch sync state on the user's device and in the local App Group cache.</p>
+    <p>Aurora Vitals is a personal health and fitness trend app for iPhone and Apple Watch. It keeps health summaries, habit logs, perceived workout effort, recovery actions, and Watch sync state on the user's device and in the local App Group cache.</p>
 
     <h2>HealthKit Data</h2>
     <p>Aurora Vitals requests read-only access to the following HealthKit data when the user grants permission:</p>
@@ -36,8 +36,16 @@
       <li>VO2 Max</li>
       <li>Walking steadiness</li>
       <li>Mindful sessions</li>
+      <li>State of Mind records from the last 7 days, only after the user separately enables this feature</li>
     </ul>
-    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, completed-workout intensity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data. Completed-workout heart rate is processed on device and summarized as average, maximum, coverage, and zone durations for personal trend reference, not for medical diagnosis; raw heart-rate samples and workout routes are not retained or exported.</p>
+    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, completed-workout intensity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data. Completed-workout heart rate is summarized on device as average, maximum, coverage, and zone durations; raw heart-rate samples and workout routes are not retained or exported.</p>
+    <p>Users may optionally rate the perceived effort of a completed workout from 1 to 10. This user-authored rating is linked only by the workout UUID, stored in the local App Group container, and never written back to Apple Health, uploaded, or synced to Apple Watch or widgets.</p>
+    <p>Personal training load uses workout duration and either local perceived effort or existing heart-rate zone summaries. Its versioned session contributions, source, exclusions, coverage, calendar windows and totals are stored only on the iPhone. The current 7 days are compared with the preceding, nonoverlapping 28 days. These derived points are not uploaded, exported, or written to HealthKit. Data Management clears this derived cache. A Pro refund hides personalized load without deleting perceived effort. A successful empty history scan hides previously derived load without making a claim about read authorization.</p>
+    <p>State of Mind records are different from Aurora Vitals' manual Mood check-ins. They appear only as a separate, read-only context view on iPhone and do not affect recovery, pressure, Mood summaries, habit correlations, reports, Local Coach, notifications, or other scores and suggestions. Aurora Vitals keeps these records only in process memory while the app is running; it does not persist, sync, export, or send them to Apple Watch, widgets, App Intents, or other services. Only the user's on/off preference is stored.</p>
+
+    <h2>Workout Preview Handoff</h2>
+    <p>On supported devices, Aurora Vitals lets the user select an activity and duration and explicitly confirm before passing only those choices through WorkoutKit to Apple's system Workout preview. The user decides in the system Workout app whether to add, save, or start the workout. Aurora Vitals does not automatically schedule or start a workout.</p>
+    <p>This WorkoutKit handoff does not write to or modify HealthKit data. Aurora Vitals does not store a local record claiming that the preview was added or the workout was completed. If the user later completes a workout and grants read access, Aurora Vitals may observe it through the existing read-only HealthKit workout import.</p>
 
     <h2>Local Processing</h2>
     <p>Aurora Vitals does not upload HealthKit data, habit logs, recovery actions, or generated summaries to cloud services. The app does not use advertising, analytics SDKs, third-party tracking, or remote AI processing.</p>
@@ -45,7 +53,7 @@
     <p>When a user chooses to export their data from Data Management, Aurora Vitals creates CSV and JSON files in temporary on-device storage and hands them to the system share sheet. Schema version 2 includes completed-workout summaries and daily energy summaries, but excludes raw heart-rate samples, HealthKit anchors, internal backups and workout routes. The app does not upload or otherwise transmit those export files.</p>
 
     <h2>Storage And Deletion</h2>
-    <p>Aurora Vitals stores generated summaries, preferences, habit logs, recovery actions, completed-workout summaries, query checkpoints, and Watch/widget sync state in local device storage and the App Group container. Users can clear Aurora Vitals' local cache from Data Management in the app. The reset removes those local artifacts so the next refresh can rebuild them from read-only HealthKit access; it does not delete workouts, heart rate, energy, routes, or other raw samples from the Apple Health app.</p>
+    <p>Aurora Vitals stores generated summaries, preferences, habit logs, perceived workout effort, recovery actions, completed-workout summaries, query checkpoints, and Watch/widget sync state in local device storage and the App Group container. Users can clear Aurora Vitals' local cache from Data Management in the app. The reset removes those local artifacts so the next refresh can rebuild HealthKit-derived data; perceived workout effort is deleted rather than rebuilt. Reset does not delete workouts, heart rate, energy, routes, or other raw samples from the Apple Health app.</p>
     <p>Users can revoke HealthKit permissions at any time in the Health app or iOS Settings. After permission is revoked, Aurora Vitals stops reading HealthKit data and missing metrics appear as collecting or unavailable.</p>
 
     <h2>Notifications</h2>
