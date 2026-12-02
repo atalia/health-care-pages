@@ -11,7 +11,7 @@
 <body>
   <main>
     <h1>Aurora Vitals Privacy Policy</h1>
-    <p class="meta">Last updated: September 30, 2026</p>
+    <p class="meta">Last updated: December 2, 2026</p>
 
     <p>Aurora Vitals is a personal health and fitness trend app for iPhone and Apple Watch. It keeps health summaries, habit logs, perceived workout effort, recovery actions, and Watch sync state on the user's device and in the local App Group cache.</p>
 
@@ -21,7 +21,7 @@
       <li>Steps</li>
       <li>Workouts</li>
       <li>Heart rate variability (SDNN)</li>
-      <li>Heart rate samples within sleep windows and associated with completed workouts</li>
+      <li>Heart rate samples within sleep windows, during completed workouts, and up to 2 minutes and 15 seconds after a workout ends</li>
       <li>Resting heart rate</li>
       <li>Sleep</li>
       <li>Respiratory rate</li>
@@ -38,7 +38,7 @@
       <li>Mindful sessions</li>
       <li>State of Mind records from the last 7 days, only after the user separately enables this feature</li>
     </ul>
-    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, completed-workout intensity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data. Completed-workout heart rate is summarized on device as average, maximum, coverage, and zone durations; raw heart-rate samples and workout routes are not retained or exported.</p>
+    <p>This data is used to generate local recovery, body load, sleep, nightly vitals, health metric, walking-steadiness direction, vitality age, activity, completed-workout intensity, relief-activity, and habit-correlation references. Aurora Vitals does not write to or modify HealthKit data. The iPhone summarizes workout heart rate as average, maximum, coverage, and time in each zone. When readings are available near the end of a workout and around 1 and 2 minutes later, the iPhone also shows how heart rate changed. The app stores these summaries locally. It does not retain or export raw heart-rate samples or workout routes.</p>
     <p>Users may optionally rate the perceived effort of a completed workout from 1 to 10. This user-authored rating is linked only by the workout UUID, stored in the local App Group container, and never written back to Apple Health, uploaded, or synced to Apple Watch or widgets.</p>
     <p>Personal training load uses workout duration and either local perceived effort or existing heart-rate zone summaries. Its versioned session contributions, source, exclusions, coverage, calendar windows and totals are stored only on the iPhone. The current 7 days are compared with the preceding, nonoverlapping 28 days. These derived points are not uploaded, exported, or written to HealthKit. Data Management clears this derived cache. A Pro refund hides personalized load without deleting perceived effort. A successful empty history scan hides previously derived load without making a claim about read authorization.</p>
     <p>State of Mind records are different from Aurora Vitals' manual Mood check-ins. They appear only as a separate, read-only context view on iPhone and do not affect recovery, pressure, Mood summaries, habit correlations, reports, Local Coach, notifications, or other scores and suggestions. Aurora Vitals keeps these records only in process memory while the app is running; it does not persist, sync, export, or send them to Apple Watch, widgets, App Intents, or other services. Only the user's on/off preference is stored.</p>
